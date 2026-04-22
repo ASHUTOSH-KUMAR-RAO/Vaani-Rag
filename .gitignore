@@ -1,0 +1,94 @@
+# ========================
+# SECRETS & ENV FILES
+# ========================
+.env
+.env.*
+*.env
+!.env.example
+
+# ========================
+# PYTHON
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ========================
+# VIRTUAL ENVIRONMENTS
+# ========================
+venv/
+.venv/
+env/
+.env/
+ENV/
+myenv/
+*.egg-info/
+dist/
+build/
+
+# ========================
+# PACKAGE MANAGERS
+# ========================
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg
+
+# ========================
+# JUPYTER NOTEBOOKS
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# TESTING & COVERAGE
+# ========================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+nosetests.xml
+test-results/
+
+# ========================
+# LOGS & DATABASES
+# ========================
+*.log
+*.sqlite3
+*.db
+logs/
+
+# ========================
+# OS FILES
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# IDEs & EDITORS
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# RAG / AI PROJECT SPECIFIC
+# ========================
+*.faiss
+*.pkl
+*.pickle
+chroma_db/
+vector_store/
+embeddings/
+*.bin
+*.pt
+*.pth
+models/
